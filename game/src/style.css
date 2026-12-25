@@ -1,0 +1,37 @@
+*{box-sizing:border-box;margin:0}body{font-family:ui-monospace,'DejaVu Sans Mono',monospace;background:#070714;color:#e8e9ff;min-height:100vh;background-image:radial-gradient(900px 500px at 15% -10%,#2b1055 0,transparent 60%),radial-gradient(800px 500px at 95% 0,#083344 0,transparent 55%)}
+header{display:flex;align-items:center;gap:22px;padding:14px 26px 10px;border-bottom:2px solid #312e81}
+.logo{font-size:34px;font-weight:900;letter-spacing:2px;color:#22d3ee;text-shadow:0 0 18px #0891b2}.logo span{color:#f472b6;text-shadow:0 0 18px #be185d}
+.tagline{color:#a5b4fc;font-size:13px;flex:1}
+nav{display:flex;gap:6px}nav button{background:#12122b;color:#a5b4fc;border:1px solid #3730a3;padding:9px 15px;border-radius:8px;cursor:pointer;font:inherit;font-weight:700}
+nav button.on{background:#f472b6;color:#1e0a2e;border-color:#f472b6}
+main{padding:16px 26px 10px;max-width:1280px;margin:auto}
+footer{padding:8px 26px 14px;color:#818cf8;font-size:12.5px;text-align:center}footer b{color:#f9a8d4}
+.panel{background:rgba(18,18,43,.88);border:1px solid #3730a3;border-radius:14px;padding:16px}
+button.act{background:#22d3ee;color:#082f3a;border:0;padding:10px 18px;border-radius:9px;font:inherit;font-weight:900;cursor:pointer}
+button.ghost{background:#1e1b4b;color:#c7d2fe;border:1px solid #4338ca;padding:9px 14px;border-radius:9px;font:inherit;cursor:pointer}
+select,input[type=number],input[type=text],textarea{background:#0b0b24;color:#e8e9ff;border:1px solid #4338ca;border-radius:8px;padding:9px;font:inherit}
+select{max-width:275px}.seedhash small{white-space:nowrap}
+label{font-size:11px;letter-spacing:1.5px;color:#818cf8;display:block;margin-bottom:5px}
+.vs{display:grid;grid-template-columns:1fr 340px 1fr;gap:16px;align-items:stretch}
+.fighter{border-radius:16px;padding:18px;text-align:center;border:2px solid}
+.fighter .name{font-size:30px;font-weight:900;letter-spacing:1px}.fighter .tag{color:#a5b4fc;font-size:12px;margin:3px 0 8px}
+.fighter .score{font-size:84px;font-weight:900;line-height:1}
+.capbar{height:16px;background:#1e1b4b;border-radius:8px;overflow:hidden;margin:8px 0 4px}.capbar i{display:block;height:100%}
+.bid{font-size:21px;margin-top:10px}.bid b{font-size:34px}
+.ordercard{text-align:center;background:linear-gradient(160deg,#1e1b4b,#3b0764);border:2px solid #f472b6;border-radius:16px;padding:16px}
+.ordercard .n{color:#f9a8d4;letter-spacing:2px;font-size:13px}.ordercard .big{font-size:56px;font-weight:900}
+.ordercard .row{display:flex;justify-content:space-around;margin-top:8px;font-size:14px}.ordercard .row b{display:block;font-size:26px;color:#22d3ee}
+.why{background:#0b0b24;border-left:5px solid #f472b6;padding:12px 16px;border-radius:8px;font-size:16px;margin:14px 0}
+.strip{display:flex;gap:3px;margin:6px 0}.strip i{flex:1;height:14px;border-radius:3px;background:#26265a}
+.controls{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:14px}.controls .sp{flex:1}
+.seedhash{font-size:52px;font-weight:900;color:#facc15;letter-spacing:1px}.seedhash small{font-size:16px;color:#a5b4fc;letter-spacing:2px;display:block}
+table{width:100%;border-collapse:collapse;font-size:15px}th{color:#818cf8;text-align:left;padding:8px;letter-spacing:1px;font-size:12px}
+td{padding:8px;border-top:1px solid #26265a}tr.hl td{background:#3b0764}
+.bar{height:12px;background:#1e1b4b;border-radius:6px;min-width:120px}.bar i{display:block;height:100%;border-radius:6px}
+.delta{font-size:64px;font-weight:900;color:#34d399}.delta.neg{color:#fb7185}
+pre{background:#05050f;border:1px solid #3730a3;border-radius:10px;padding:14px;font-size:13.5px;line-height:1.55;color:#a5f3fc;overflow:auto}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+h2{font-size:24px;margin-bottom:6px}h2 .pink{color:#f472b6}.sub{color:#a5b4fc;margin-bottom:14px;font-size:14px}
+input[type=range]{width:100%;accent-color:#f472b6;height:28px}
+.feed{font-size:13.5px;line-height:1.7;color:#c7d2fe}.feed b{color:#fff}
+.kpis{display:flex;gap:26px;margin-left:auto}.kpis div b{font-size:34px;display:block;color:#22d3ee}.kpis div span{font-size:11px;color:#818cf8;letter-spacing:1.5px}
