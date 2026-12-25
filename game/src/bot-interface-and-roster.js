@@ -17,9 +17,9 @@ export const BOTS = [
     blurb: 'Only strikes when headroom per unit is rich; bids lean to win cheap.',
     bid: s => headroom(s) < 2.2 ? null : clampBid(s, s.order.cost + 1 + (s.order.ceiling - s.order.cost) * 0.28) },
   { id: 'kestrel2', name: 'KESTREL mk2', tag: 'value sniper, tuned', color: '#67e8f9',
-    blurb: 'mk2 lowers the strike bar late in a half and shades bids by remaining capacity.',
-    bid: s => { const bar = s.ordersLeft < 9 ? 1.4 : 2.0; if (headroom(s) < bar) return null;
-      const shade = s.myCapacity > 14 ? 0.22 : 0.38;
+    blurb: 'mk2 lowers the strike bar late in a half; bids bolder with capacity to spare, leaner as it runs low.',
+    bid: s => { const bar = s.ordersLeft < 9 ? 1.4 : 2.1; if (headroom(s) < bar) return null;
+      const shade = s.myCapacity > 14 ? 0.32 : 0.30;
       return clampBid(s, s.order.cost + 1 + (s.order.ceiling - s.order.cost) * shade); } },
   { id: 'mule', name: 'MULE', tag: 'bulk hauler', color: '#f59e0b',
     blurb: 'Loves big orders, ignores small ones, bids near the ceiling to secure volume.',
